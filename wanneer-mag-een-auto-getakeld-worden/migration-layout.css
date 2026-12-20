@@ -1,0 +1,44 @@
+/* Original inline CSS captured from the live ACR page. Review before publishing. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+main.stage-main p{max-width:none;}
+.l-m:has(.tow) .s-basic .s-c{width:100%!important;max-width:none!important;padding:0!important}.tow .tw-fixed{display:grid;grid-template-columns:1fr 1fr}.tow .tw-fixed a{flex-direction:row;gap:8px;text-align:center;font-size:16px}.tow .tw-fixed a+ a{background:#155f3b;color:white;border-left:2px solid #111}.tow .tw-fixed small{display:none}.tow .tw-photo-grid figure:first-child img{object-fit:contain;background:#101416}.tow .tw-photo img{visibility:visible!important;opacity:1!important}@media(max-width:600px){.tow .tw-fixed a{font-size:14px;min-height:64px;padding:12px 8px}}
+
+.tow .tw-hero .tw-photo img{aspect-ratio:16/9;object-fit:contain;background:#111416}@media(max-width:600px){.tow .tw-header .tw-wrap>.tw-button{display:none}.tow .tw-hero-grid>.tw-photo{order:-1;width:100%}.tow .tw-hero-grid{gap:22px}.tow .tw-hero{padding-top:24px}.tow .tw-hero .tw-photo img{max-height:230px}.tow .tw-hero .tw-photo figcaption{font-size:11px}}
+
+body:has(#acr-buurt) main.l-m .b-text{display:none!important}
+
+.sticky-call-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff; /* Witte achtergrond */
+        color: #000000; /* Zwarte tekst */
+        text-align: center;
+        padding: 15px 0;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1); /* Subtiele schaduw */
+        z-index: 9999;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+        border-top: 1px solid #eeeeee;
+    }
+
+    .sticky-call-bar i {
+        margin-right: 10px;
+        font-size: 20px;
+    }
+
+    /* Verberg op desktop, alleen tonen op mobiel */
+    @media screen and (min-width: 768px) {
+        .sticky-call-bar {
+            display: none;
+        }
+    }
+/* Adapt only the static migration wrapper, keeping the original inner layout. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+.stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
+.stage-head{position:relative;z-index:10001;}

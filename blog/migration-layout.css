@@ -1,0 +1,208 @@
+/* Original inline CSS captured from the live ACR page. Review before publishing. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+main.stage-main p{max-width:none;}
+.l-m:has(.tow) .s-basic .s-c{width:100%!important;max-width:none!important;padding:0!important}.tow .tw-fixed{display:grid;grid-template-columns:1fr 1fr}.tow .tw-fixed a{flex-direction:row;gap:8px;text-align:center;font-size:16px}.tow .tw-fixed a+ a{background:#155f3b;color:white;border-left:2px solid #111}.tow .tw-fixed small{display:none}.tow .tw-photo-grid figure:first-child img{object-fit:contain;background:#101416}.tow .tw-photo img{visibility:visible!important;opacity:1!important}@media(max-width:600px){.tow .tw-fixed a{font-size:14px;min-height:64px;padding:12px 8px}}
+
+.tow .tw-hero .tw-photo img{aspect-ratio:16/9;object-fit:contain;background:#111416}@media(max-width:600px){.tow .tw-header .tw-wrap>.tw-button{display:none}.tow .tw-hero-grid>.tw-photo{order:-1;width:100%}.tow .tw-hero-grid{gap:22px}.tow .tw-hero{padding-top:24px}.tow .tw-hero .tw-photo img{max-height:230px}.tow .tw-hero .tw-photo figcaption{font-size:11px}}
+
+body:has(#acr-buurt) main.l-m .b-text{display:none!important}
+
+:root{
+  --y:#ffcc00;
+  --b:#000;
+  --d:#0a0a0a;
+  --text:#ccc;
+}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--b);
+  color:white;
+  padding-bottom:110px;
+  line-height:1.6;
+}
+
+h1,h2,.logo{
+  font-family:"Arial Black",sans-serif;
+  text-transform:uppercase;
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:20px;
+  border-bottom:4px solid var(--y);
+}
+.logo{
+  color:var(--y);
+  font-size:1.4rem;
+  letter-spacing:2px;
+}
+
+/* HERO */
+.hero{
+  padding:60px 20px;
+  text-align:center;
+  background:linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.85)),url("hero.webp");
+  background-size:cover;
+  background-position:center;
+}
+.hero h1{
+  color:var(--y);
+  font-size:2.6rem;
+  margin:0;
+  line-height:1.1;
+}
+.hero p{
+  font-weight:bold;
+  margin-top:15px;
+  color:#fff;
+}
+
+/* CONTENT */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* INTRO TEXT */
+.intro{
+  color:#ccc;
+  max-width:850px;
+  margin:0 auto 30px auto;
+  font-size:1.02rem;
+}
+
+/* BLOG GRID */
+.blog-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+
+/* BLOG CARD */
+.blog-card{
+  background:var(--d);
+  border:1px solid #222;
+  border-bottom:4px solid #222;
+  transition:.2s;
+}
+.blog-card:hover{
+  border-color:var(--y);
+  border-bottom-color:var(--y);
+  transform:translateY(-4px);
+}
+
+.blog-content{
+  padding:25px;
+}
+
+.blog-cat{
+  background:white;
+  color:black;
+  font-size:.75rem;
+  font-weight:900;
+  text-transform:uppercase;
+  padding:4px 10px;
+  display:inline-block;
+  margin-bottom:10px;
+}
+
+.blog-content h2{
+  font-size:1.4rem;
+  margin:10px 0;
+  color:white;
+  line-height:1.15;
+}
+
+.blog-content p{
+  color:var(--text);
+  margin-bottom:18px;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  background:var(--y);
+  color:black;
+  padding:12px 18px;
+  text-decoration:none;
+  font-weight:900;
+  font-family:"Arial Black",sans-serif;
+  text-transform:uppercase;
+  border-radius:4px;
+}
+.btn:hover{
+  background:white;
+}
+
+/* CTA BLOCK */
+.cta-block{
+  background:#111;
+  padding:40px 20px;
+  text-align:center;
+  margin-top:40px;
+  border-top:4px solid var(--y);
+}
+.cta-block h2{
+  color:var(--y);
+  margin:0 0 10px 0;
+}
+.cta-block p{
+  color:#ddd;
+  max-width:750px;
+  margin:0 auto;
+}
+
+.cta-btn{
+  display:inline-block;
+  margin-top:18px;
+  background:var(--y);
+  color:black;
+  padding:18px 28px;
+  font-size:1.35rem;
+  text-decoration:none;
+  font-family:"Arial Black",sans-serif;
+  text-transform:uppercase;
+  border-radius:6px;
+  box-shadow:0 6px 0 #b38f00;
+}
+
+/* STICKY CALL */
+.sticky{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:var(--y);
+  color:black;
+  padding:15px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-weight:900;
+  text-decoration:none;
+  border-top:5px solid #000;
+  box-sizing:border-box;
+  z-index:9999;
+}
+.phone{
+  background:black;
+  color:var(--y);
+  padding:10px 16px;
+  border-radius:6px;
+  font-family:"Arial Black",sans-serif;
+}
+
+@media(max-width:600px){
+  .hero h1{font-size:2rem}
+  .blog-grid{grid-template-columns:1fr}
+  .sticky{flex-direction:column;gap:10px;text-align:center}
+  .phone{width:90%;text-align:center}
+}
+/* Adapt only the static migration wrapper, keeping the original inner layout. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+.stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
+.stage-head{position:relative;z-index:10001;}

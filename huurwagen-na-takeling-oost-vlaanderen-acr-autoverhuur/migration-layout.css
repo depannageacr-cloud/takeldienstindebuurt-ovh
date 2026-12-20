@@ -1,0 +1,436 @@
+/* Original inline CSS captured from the live ACR page. Review before publishing. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+main.stage-main p{max-width:none;}
+.l-m:has(.tow) .s-basic .s-c{width:100%!important;max-width:none!important;padding:0!important}.tow .tw-fixed{display:grid;grid-template-columns:1fr 1fr}.tow .tw-fixed a{flex-direction:row;gap:8px;text-align:center;font-size:16px}.tow .tw-fixed a+ a{background:#155f3b;color:white;border-left:2px solid #111}.tow .tw-fixed small{display:none}.tow .tw-photo-grid figure:first-child img{object-fit:contain;background:#101416}.tow .tw-photo img{visibility:visible!important;opacity:1!important}@media(max-width:600px){.tow .tw-fixed a{font-size:14px;min-height:64px;padding:12px 8px}}
+
+.tow .tw-hero .tw-photo img{aspect-ratio:16/9;object-fit:contain;background:#111416}@media(max-width:600px){.tow .tw-header .tw-wrap>.tw-button{display:none}.tow .tw-hero-grid>.tw-photo{order:-1;width:100%}.tow .tw-hero-grid{gap:22px}.tow .tw-hero{padding-top:24px}.tow .tw-hero .tw-photo img{max-height:230px}.tow .tw-hero .tw-photo figcaption{font-size:11px}}
+
+body:has(#acr-buurt) main.l-m .b-text{display:none!important}
+
+.tdib-page{
+    font-family:Arial,Helvetica,sans-serif;
+    margin:0;
+    color:#17212b;
+    background:#ffffff;
+    line-height:1.7;
+}
+
+.tdib-page *{
+    box-sizing:border-box;
+}
+
+.tdib-wrap{
+    max-width:1160px;
+    margin:0 auto;
+    padding:0 22px;
+}
+
+.tdib-section{
+    padding:70px 0;
+}
+
+.tdib-light{
+    background:#f5f8fb;
+}
+
+.tdib-hero{
+    background:linear-gradient(135deg,#081725,#173a55);
+    color:#ffffff;
+    text-align:center;
+    padding:90px 0 78px;
+}
+
+.tdib-kicker{
+    color:#ffd24d;
+    font-size:13px;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    margin-bottom:12px;
+}
+
+.tdib-hero h1{
+    max-width:980px;
+    margin:0 auto 20px;
+    font-size:clamp(38px,6vw,64px);
+    line-height:1.08;
+    color:#ffffff;
+}
+
+.tdib-hero p{
+    max-width:860px;
+    margin:0 auto 28px;
+    font-size:20px;
+    color:#edf4f8;
+}
+
+.tdib-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.tdib-btn{
+    display:inline-block;
+    padding:15px 23px;
+    border-radius:10px;
+    font-weight:900;
+    text-decoration:none;
+}
+
+.tdib-primary{
+    background:#f4b400;
+    color:#111111;
+}
+
+.tdib-secondary{
+    border:2px solid #ffffff;
+    color:#ffffff;
+}
+
+.tdib-trust{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    max-width:980px;
+    margin:35px auto 0;
+}
+
+.tdib-trust div{
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.16);
+    padding:16px;
+    border-radius:11px;
+    font-weight:900;
+}
+
+.tdib-title{
+    color:#0d2d46;
+    text-align:center;
+    font-size:clamp(30px,4vw,44px);
+    line-height:1.15;
+    margin:0 auto 14px;
+}
+
+.tdib-lead{
+    max-width:900px;
+    margin:0 auto 38px;
+    text-align:center;
+    color:#5b6874;
+    font-size:19px;
+}
+
+.tdib-direct{
+    max-width:960px;
+    margin:0 auto;
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-left:6px solid #f4b400;
+    border-radius:17px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(13,45,70,.08);
+}
+
+.tdib-direct h2{
+    color:#0d2d46;
+    margin:0 0 12px;
+    font-size:30px;
+}
+
+.tdib-direct a{
+    color:#0d2d46;
+    font-weight:900;
+}
+
+.tdib-two{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+}
+
+.tdib-box{
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-radius:17px;
+    padding:30px;
+    box-shadow:0 9px 28px rgba(13,45,70,.07);
+}
+
+.tdib-box h2{
+    color:#0d2d46;
+    margin:0 0 14px;
+    font-size:29px;
+    line-height:1.2;
+}
+
+.tdib-box ul{
+    padding-left:21px;
+    margin-bottom:0;
+}
+
+.tdib-box li{
+    margin-bottom:8px;
+}
+
+.tdib-price-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.tdib-price{
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-radius:17px;
+    padding:28px 18px;
+    text-align:center;
+    box-shadow:0 9px 28px rgba(13,45,70,.07);
+}
+
+.tdib-price span{
+    display:block;
+    color:#697681;
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+.tdib-price strong{
+    display:block;
+    color:#0d2d46;
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.tdib-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.tdib-card{
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-radius:16px;
+    padding:25px;
+    text-align:center;
+}
+
+.tdib-card h3{
+    color:#0d2d46;
+    margin:0 0 9px;
+    font-size:21px;
+}
+
+.tdib-steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.tdib-step{
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-radius:17px;
+    padding:27px;
+    text-align:center;
+}
+
+.tdib-number{
+    width:46px;
+    height:46px;
+    margin:0 auto 13px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#f4b400;
+    color:#111111;
+    font-weight:900;
+}
+
+.tdib-step h3{
+    color:#0d2d46;
+    margin:0 0 8px;
+}
+
+.tdib-company{
+    max-width:960px;
+    margin:0 auto;
+    background:#0d2d46;
+    color:#ffffff;
+    border-radius:20px;
+    padding:38px;
+}
+
+.tdib-company h2{
+    color:#ffffff;
+    font-size:34px;
+    margin:0 0 12px;
+}
+
+.tdib-company p{
+    color:#edf4f8;
+}
+
+.tdib-company-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:13px;
+    margin:25px 0;
+}
+
+.tdib-company-item{
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.14);
+    padding:16px;
+    border-radius:10px;
+}
+
+.tdib-company-item strong{
+    color:#ffd24d;
+}
+
+.tdib-company-item a{
+    color:#ffffff;
+    font-weight:900;
+}
+
+.tdib-region-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.tdib-region{
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-radius:16px;
+    padding:22px;
+    text-align:center;
+}
+
+.tdib-region h3{
+    color:#0d2d46;
+    margin:0 0 8px;
+}
+
+.tdib-faq{
+    max-width:960px;
+    margin:0 auto;
+    display:grid;
+    gap:14px;
+}
+
+.tdib-faq details{
+    background:#ffffff;
+    border:1px solid #dde6ec;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.tdib-faq summary{
+    padding:20px 22px;
+    cursor:pointer;
+    color:#0d2d46;
+    font-weight:900;
+    font-size:18px;
+}
+
+.tdib-faq p{
+    margin:0;
+    padding:0 22px 21px;
+}
+
+.tdib-note{
+    max-width:960px;
+    margin:30px auto 0;
+    background:#fff7dc;
+    border:1px solid #efd170;
+    padding:18px;
+    border-radius:13px;
+    text-align:center;
+}
+
+.tdib-note a{
+    color:#0d2d46;
+    font-weight:900;
+}
+
+.tdib-cta{
+    background:#0d2d46;
+    color:#ffffff;
+    text-align:center;
+    border-radius:20px;
+    padding:52px 25px;
+}
+
+.tdib-cta h2{
+    color:#ffffff;
+    margin:0 0 12px;
+    font-size:clamp(30px,4vw,44px);
+}
+
+.tdib-cta p{
+    max-width:760px;
+    margin:0 auto 25px;
+    color:#edf4f8;
+    font-size:18px;
+}
+
+.tdib-links{
+    text-align:center;
+    margin-top:28px;
+}
+
+.tdib-links a{
+    display:inline-block;
+    margin:5px 8px;
+    color:#0d2d46;
+    font-weight:900;
+}
+
+@media(max-width:950px){
+    .tdib-price-grid,
+    .tdib-trust,
+    .tdib-region-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .tdib-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:800px){
+    .tdib-two,
+    .tdib-steps{
+        grid-template-columns:1fr;
+    }
+
+    .tdib-section{
+        padding:50px 0;
+    }
+}
+
+@media(max-width:560px){
+    .tdib-price-grid,
+    .tdib-trust,
+    .tdib-region-grid,
+    .tdib-grid,
+    .tdib-company-grid{
+        grid-template-columns:1fr;
+    }
+
+    .tdib-hero{
+        padding:65px 0 55px;
+    }
+
+    .tdib-company{
+        padding:28px 20px;
+    }
+}
+/* Adapt only the static migration wrapper, keeping the original inner layout. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+.stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
+.stage-head{position:relative;z-index:10001;}

@@ -1,5 +1,20 @@
 Options -Indexes
 DirectoryIndex index.html
+<IfModule mod_setenvif.c>
+SetEnvIfNoCase Host "^(www\.)?takeldienstindebuurt\.be(:[0-9]+)?$" acr_production
+</IfModule>
 <IfModule mod_headers.c>
-Header always set X-Robots-Tag "noindex, nofollow"
+Header always set X-Robots-Tag "noindex, nofollow" env=!acr_production
+</IfModule>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Test hosts stay out of crawlers. Production hosts retain their original canonical paths.
+RewriteCond %{HTTP_HOST} !^(www\.)?takeldienstindebuurt\.be(:[0-9]+)?$ [NC]
+RewriteRule ^robots\.txt$ robots-stage.txt [L]
+RewriteCond %{HTTP_HOST} ^takeldienstindebuurt\.be(:[0-9]+)?$ [NC]
+RewriteRule ^ https://www.takeldienstindebuurt.be%{REQUEST_URI} [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^www\.takeldienstindebuurt\.be(:[0-9]+)?$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+RewriteRule ^ https://www.takeldienstindebuurt.be%{REQUEST_URI} [R=301,L,NE]
 </IfModule>

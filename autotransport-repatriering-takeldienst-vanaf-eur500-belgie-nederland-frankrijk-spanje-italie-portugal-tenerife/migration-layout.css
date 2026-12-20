@@ -1,0 +1,94 @@
+/* Original inline CSS captured from the live ACR page. Review before publishing. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+main.stage-main p{max-width:none;}
+.l-m:has(.tow) .s-basic .s-c{width:100%!important;max-width:none!important;padding:0!important}.tow .tw-fixed{display:grid;grid-template-columns:1fr 1fr}.tow .tw-fixed a{flex-direction:row;gap:8px;text-align:center;font-size:16px}.tow .tw-fixed a+ a{background:#155f3b;color:white;border-left:2px solid #111}.tow .tw-fixed small{display:none}.tow .tw-photo-grid figure:first-child img{object-fit:contain;background:#101416}.tow .tw-photo img{visibility:visible!important;opacity:1!important}@media(max-width:600px){.tow .tw-fixed a{font-size:14px;min-height:64px;padding:12px 8px}}
+
+.tow .tw-hero .tw-photo img{aspect-ratio:16/9;object-fit:contain;background:#111416}@media(max-width:600px){.tow .tw-header .tw-wrap>.tw-button{display:none}.tow .tw-hero-grid>.tw-photo{order:-1;width:100%}.tow .tw-hero-grid{gap:22px}.tow .tw-hero{padding-top:24px}.tow .tw-hero .tw-photo img{max-height:230px}.tow .tw-hero .tw-photo figcaption{font-size:11px}}
+
+body:has(#acr-buurt) main.l-m .b-text{display:none!important}
+
+:root {
+            --acr-yellow: #ffcc00;
+            --acr-black: #000000;
+            --amber-strobe: #ffaa00;
+            --strobe-speed: 0.8s;
+        }
+
+        body { 
+            font-family: 'Arial Black', Gadget, sans-serif; 
+            margin: 0; padding: 0; background-color: var(--acr-black); color: white;
+            padding-bottom: 140px; 
+            line-height: 1.4;
+        }
+
+        /* AMERICAN STROBE EFFECT */
+        .strobe-bar {
+            width: 100%; height: 16px; background: #000; display: flex;
+            position: sticky; top: 0; z-index: 10000; gap: 4px;
+        }
+        .led { flex: 1; height: 100%; background: #222; }
+        .flash-l { animation: strobe var(--strobe-speed) infinite; }
+        .flash-r { animation: strobe var(--strobe-speed) infinite calc(var(--strobe-speed) / 2); }
+        @keyframes strobe {
+            0%, 20% { background: var(--amber-strobe); box-shadow: 0 0 20px var(--amber-strobe); }
+            25%, 100% { background: #222; }
+        }
+
+        /* LIVE STATUS INDICATOR */
+        .live-status {
+            background: #111; text-align: center; padding: 10px; border-bottom: 1px solid #333;
+        }
+        .pulse-dot {
+            height: 12px; width: 12px; background-color: #00ff00; border-radius: 50%;
+            display: inline-block; margin-right: 8px; box-shadow: 0 0 10px #00ff00;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+
+        header { background: #000; padding: 20px 10px; text-align: center; border-bottom: 3px solid var(--acr-yellow); }
+        .logo { color: var(--acr-yellow); font-size: 1.3rem; text-transform: uppercase; font-weight: 900; letter-spacing: 2px; }
+
+        .hero { 
+            padding: 50px 20px; text-align: center; background: #000;
+            border-bottom: 2px solid var(--acr-yellow);
+        }
+        h1 { color: var(--acr-yellow); font-size: 2.2rem; margin: 0; text-transform: uppercase; }
+
+        .grid-container { padding: 30px 20px; max-width: 1000px; margin: 0 auto; }
+        
+        .info-card { 
+            background: #111; border-left: 8px solid var(--acr-yellow); 
+            padding: 30px; margin-bottom: 30px; border-radius: 0 8px 8px 0;
+        }
+
+        /* PRIJSLIJST STYLE */
+        .price-card {
+            background: #111; border: 1px solid #333; border-radius: 8px;
+            margin-bottom: 25px; overflow: hidden;
+        }
+        .price-header { background: var(--acr-yellow); color: #000; padding: 15px; font-weight: 900; text-transform: uppercase; text-align: center; }
+        .price-row { display: flex; justify-content: space-between; padding: 12px 20px; border-bottom: 1px solid #222; }
+        .price-row:last-child { border-bottom: none; }
+        .country { font-weight: bold; font-family: sans-serif; }
+        .price { color: var(--acr-yellow); font-weight: 900; }
+
+        /* GELE STICKY BAR ONDERAAN (ZOALS HOME) */
+        .sticky-btn {
+            position: fixed; bottom: 0; left: 0; width: 100%;
+            background: var(--acr-yellow); color: #000;
+            text-align: center; padding: 18px 10px; font-size: 1.5rem;
+            font-weight: 900; text-decoration: none; border-top: 5px solid #000;
+            z-index: 10001; display: flex; justify-content: center; align-items: center; gap: 20px;
+            box-sizing: border-box;
+        }
+        .phone-box { background: #000; color: var(--acr-yellow); padding: 8px 18px; border-radius: 5px; font-size: 1.4rem; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.6rem; }
+            .sticky-btn { gap: 10px; flex-direction: column; padding: 12px 10px; }
+            .phone-box { font-size: 1.3rem; width: 90%; text-align: center; }
+        }
+/* Adapt only the static migration wrapper, keeping the original inner layout. */
+main.stage-main{max-width:none;background:transparent;margin:0;padding:0;}
+.stage-alert{position:relative;z-index:10001;color:#17202b;background:#fff2ba;text-align:center;}
+.stage-head{position:relative;z-index:10001;}
