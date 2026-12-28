@@ -11,7 +11,7 @@ RewriteEngine On
 # ACR 2026-12-28: one hop for public pages. Keep originals, assets, sitemaps and form endpoints.
 RewriteCond %{HTTP_HOST} ^(?:www\.)?takeldienstindebuurt\.be(?::[0-9]+)?$ [NC]
 RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
-RewriteRule ^(?:index\.(?:html?|php))?$ https://www.takeldienstacr.be/takeldienst-in-de-buurt/ [R=301,L,NE,NC]
+RewriteRule ^(?:index\.(?:html?|php))?$ https://www.takeldienstacr.be/ [R=301,L,NE,NC]
 RewriteCond %{HTTP_HOST} ^(?:www\.)?takeldienstindebuurt\.be(?::[0-9]+)?$ [NC]
 RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
 RewriteRule ^auto-in-panne-wat-nu(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/blog/ [R=301,L,NE,NC]
